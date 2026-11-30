@@ -16,9 +16,9 @@ https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1 tvg-id="smotrim-100-fakty" tvg-logo="https://i.imgur.com/dB3cJzO.png" iptv-org-id="Smotrim100Fakty.ru" group-title="Документальные" tvg-name="Смотрим 100% Факты",Смотрим 100% Факты
 https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
 #EXTINF:-1 tvg-id="viasat-explore" tvg-logo="https://i.imgur.com/EGIpLPu.png" iptv-org-id="vijuExplore.ru" group-title="Документальные" tvg-name="Viju Explore",Viju Explore
-http://46.53.200.153:7777/play/a01i/index.m3u8
+http://188.113.190.15/32/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-id="viasat-history" tvg-logo="https://i.imgur.com/FqWkeXb.png" iptv-org-id="vijuHistory.ru" group-title="Документальные" tvg-name="Viju History",Viju History
-http://46.53.200.153:7777/play/a01j/index.m3u8
+https://cache1.cinerama.uz/1046/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="viasat-nature" tvg-logo="https://i.imgur.com/8BPZ18l.png" iptv-org-id="vijuNature.ru" group-title="Документальные" tvg-name="Viju Nature",Viju Nature
 https://cache1.cinerama.uz/1228/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="zhivaya-planeta" tvg-logo="https://i.imgur.com/onNv1tM.png" iptv-org-id="ZhivayaPlaneta.ru" group-title="Документальные" tvg-name="Живая Планета",Живая Планета
@@ -50,21 +50,21 @@ https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=20
 #EXTINF:-1 tvg-id="360-podmoskovie" tvg-logo="https://i.imgur.com/VTJqdoX.png" iptv-org-id="360.ru" group-title="Федеральные" tvg-name="360°",360°
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:-1 tvg-id="pervy" tvg-logo="https://i.imgur.com/RUSX0rX.png" iptv-org-id="ChannelOne.ru" group-title="Федеральные" tvg-name="Первый канал (ОРТ)",Первый канал (ОРТ)
-https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=vlVB5NFkovVB30n_IYEM0w&e=2095622350&scheme=https
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=QyBzWvtk6GWx5HZLv7_t1A&e=2095755188&scheme=https
 #EXTINF:-1 tvg-id="mir" tvg-logo="https://i.imgur.com/AqWaJT8.png" iptv-org-id="Mir.ru" group-title="Федеральные" tvg-name="Мир",Мир
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="zvezda" tvg-logo="https://i.imgur.com/4PAcpfM.png" iptv-org-id="Zvezda.ru" group-title="Федеральные" tvg-name="Звезда",Звезда
-https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=opdjqd8JntPio6NnENesbA&e=2095622351&scheme=https
+https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=3bVICdNWm83rPYTB_w0xLA&e=2095755190&scheme=https
 #EXTINF:-1 tvg-id="rossia1" tvg-logo="https://i.imgur.com/Osd2JHL.png" iptv-org-id="Russia1.ru" group-title="Федеральные" tvg-name="Россия 1 HD",Россия 1 HD
-https://bl.rutube.ru/livestream/2742a3c42be661ea732705f80adb7bdd/index.m3u8?s=a7IgTYGpeVa5VkiJHO3o3w&e=2095622354&scheme=https
+https://bl.rutube.ru/livestream/2742a3c42be661ea732705f80adb7bdd/index.m3u8?s=sFZnCrLhB1keruTPj3rX4A&e=2095755192&scheme=https
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" iptv-org-id="TVCentr.ru" group-title="Федеральные" tvg-name="ТВ Центр",ТВ Центр
 http://31.148.5.241/kanal_10/index.m3u8
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" iptv-org-id="RussiaK.ru" group-title="Федеральные" tvg-name="Культура HD",Культура HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://i.imgur.com/9r1BKzK.png" iptv-org-id="NTV.ru" group-title="Федеральные" tvg-name="НТВ HD",НТВ HD
-https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=0KApboqOh4pHTGsb5t0Tgg&e=2095622357&scheme=https
+https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=HZXKEd4ElcJX54ZLqh_xhA&e=2095755196&scheme=https
 #EXTINF:-1 tvg-id="otr" tvg-logo="https://i.imgur.com/VaWlnjZ.png" iptv-org-id="OTR.ru" group-title="Федеральные" tvg-name="ОТР",ОТР
-https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=7NCyEYq06G8nyvbNXFPoVg&e=2095622359&scheme=https
+https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=6ykczwEXSzQC5dAyPDc_1g&e=2095755198&scheme=https
 #EXTINF:-1 tvg-id="bollywood-hd" tvg-logo="https://i.imgur.com/YLQRnXt.png" iptv-org-id="Bollywood.ru" group-title="Кино" tvg-name="Bollywood HD",Bollywood HD
 http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 tvg-id="dorama" tvg-logo="https://i.imgur.com/ZH5LuXU.png" iptv-org-id="Dorama.ru" group-title="Кино" tvg-name="Дорама",Дорама
@@ -73,14 +73,8 @@ https://cache1.cinerama.uz/1273/tracks-v1a1/mono.m3u8
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
 #EXTINF:-1 tvg-id="star-family" tvg-logo="https://i.imgur.com/eGuGHnZ.png" iptv-org-id="StarFamily.ru" group-title="Кино" tvg-name="Star Family",Star Family
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="tv1000" tvg-logo="https://i.imgur.com/ZMsyjSr.png" iptv-org-id="vijuTV1000.ru" group-title="Кино" tvg-name="Viju TV1000",Viju TV1000
-http://46.53.200.153:7777/play/TV_1000/index.m3u8
 #EXTINF:-1 tvg-id="tv1000-action" tvg-logo="https://i.imgur.com/TMmyuzh.png" iptv-org-id="vijuTV1000action.ru" group-title="Кино" tvg-name="Viju TV1000 action",Viju TV1000 action
 https://cache1.cinerama.uz/1225/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="viju-tv1000-novella" tvg-logo="https://www.cableman.ru/sites/default/files/viju_TV1000_%D0%BD%D0%BE%D0%B2%D0%B5%D0%BB%D0%BB%D0%B0_color_rgb_02%20%281%29.png" iptv-org-id="vijuTV1000novella.ru" group-title="Кино" tvg-name="Viju TV1000 novella HD",Viju TV1000 novella HD
-http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
-#EXTINF:-1 tvg-id="viju-tv1000-romantica" tvg-logo="https://rnnxdki1nv.a.trbcdn.net/viasat/production/tvchannels/dc243048-c5ad-4ccc-86c6-3a480874ec29/logos/flo59mr6lh1jf68g3021urgwtd5k" iptv-org-id="vijuTV1000romantica.ru" group-title="Кино" tvg-name="Viju TV1000 romantica HD",Viju TV1000 romantica HD
-http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
 #EXTINF:-1 tvg-id="tv1000-russkoe-kino" tvg-logo="https://i.imgur.com/Meak2y4.png" iptv-org-id="vijuTV1000russkoe.ru" group-title="Кино" tvg-name="Viju TV1000 Русское",Viju TV1000 Русское
 https://cache1.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="vip-megahit" tvg-logo="https://i.imgur.com/oIQNddV.png" iptv-org-id="vijuPlusMegahit.ru" group-title="Кино" tvg-name="Viju+ Megahit HD",Viju+ Megahit HD
@@ -126,9 +120,9 @@ https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="9kanal-israel" tvg-logo="https://i.imgur.com/pttM3KQ.png" iptv-org-id="Channel9.il" group-title="Новости" tvg-name="9 канал",9 канал
 https://contact.gostreaming.tv/Con-11/index.m3u8
 #EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" iptv-org-id="Russia24.ru" group-title="Новости" tvg-name="Россия 24",Россия 24
-https://bl.rutube.ru/livestream/ad6ba2e9e587406b29978b861b7b7dd1/index.m3u8?s=doZsEIbvKm5flfNqLGt1tQ&e=2095622368&scheme=https
+https://bl.rutube.ru/livestream/ad6ba2e9e587406b29978b861b7b7dd1/index.m3u8?s=Rx_iwU8Wi-4M2DZKZ7JS9g&e=2095755204&scheme=https
 #EXTINF:-1 tvg-id="izvestia" tvg-logo="https://i.imgur.com/r5HzA6J.png" iptv-org-id="Izvestia.ru" group-title="Новости" tvg-name="Известия",Известия
-https://bl.rutube.ru/livestream/3c47861a8b4b51639e41be092053b966/index.m3u8?s=2YNi3_pJ07POxkN5918NWg&e=2095622370&scheme=https
+https://bl.rutube.ru/livestream/3c47861a8b4b51639e41be092053b966/index.m3u8?s=9PvYDtvhmojvt5ykB2l1dA&e=2095755206&scheme=https
 #EXTINF:-1 tvg-id="mir-24" tvg-logo="https://i.imgur.com/dj9c8Yd.png" iptv-org-id="Mir24.ru" group-title="Новости" tvg-name="Мир 24",Мир 24
 https://cache1.cinerama.uz/1219/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="rbk" tvg-logo="https://i.imgur.com/CwhmJby.png" iptv-org-id="RBKTV.ru" group-title="Новости" tvg-name="RBK-TV",RBK-TV
@@ -152,7 +146,7 @@ https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
 #EXTINF:-1 tvg-id="pes-ua" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg" iptv-org-id="Pes.ru" group-title="Сериалы" tvg-name="Пёс",Пёс
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
 #EXTINF:-1 tvg-id="sapfir" tvg-logo="https://i.imgur.com/NMOBvle.png" iptv-org-id="Saphire.ru" group-title="Кино" tvg-name="Сапфир",Сапфир
-http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
+http://188.113.190.15/182/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-id="olsib-shef" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg" iptv-org-id="Shef.ru" group-title="Сериалы" tvg-name="Шеф",Шеф
 https://cdn-dvr.ntv.ru/Shef/index.m3u8
 #EXTINF:-1 tvg-id="cineman-skorpom" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" iptv-org-id="Skorayapomoshch.ru" group-title="Сериалы" tvg-name="Скорая помощь",Скорая помощь
@@ -166,7 +160,7 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist
 #EXTINF:-1 tvg-id="cinema-ru" tvg-logo="https://i.imgur.com/b5e9qUA.png" iptv-org-id="Cinema.ru" group-title="Кино" tvg-name="Cinema",Cinema
 https://cache1.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="indiyskoe-kino" tvg-logo="https://i.imgur.com/LL8GyCh.png" iptv-org-id="IndiyskoyeKino.ru" group-title="Кино" tvg-name="Индийское кино",Индийское кино
-https://cache1.cinerama.uz/1060/tracks-v1a1/mono.m3u8
+http://188.113.190.12/329/index.m3u8
 #EXTINF:-1 tvg-id="kinoxit" tvg-logo="https://i.imgur.com/Ge8vkQM.png" iptv-org-id="KinoHit.ru" group-title="Кино" tvg-name="Кинохит",Кинохит
 https://cache1.cinerama.uz/1055/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="kinokomedia" tvg-logo="https://i.imgur.com/dVjtth0.png" iptv-org-id="Kinokomedija.ru" group-title="Кино" tvg-name="Кинокомедия",Кинокомедия
@@ -182,7 +176,7 @@ https://cache1.cinerama.uz/1235/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="kinosvidanie" tvg-logo="https://i.imgur.com/ZRaWqxj.png" iptv-org-id="Kinosvidanie.ru" group-title="Кино" tvg-name="Киносвидание",Киносвидание
 https://cache1.cinerama.uz/1203/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="mosfilm" tvg-logo="https://i.imgur.com/95Y8jb6.png" iptv-org-id="MosfilmGoldCollection.ru" group-title="Кино" tvg-name="Мосфильм Золотая коллекция",Мосфильм Золотая коллекция
-http://178.134.1.158:8081/mosfilm/index.m3u8
+http://s7.merlive.am/mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="muzhskoe-kino" tvg-logo="https://i.imgur.com/8RN3tQC.png" iptv-org-id="Muzhskoekino.ru" group-title="Кино" tvg-name="Мужское кино",Мужское кино
 https://cache1.cinerama.uz/1237/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="nashe-novoe-kino" tvg-logo="https://i.imgur.com/IOxIsPj.png" iptv-org-id="NasheNovoeKino.ru" group-title="Кино" tvg-name="Наше новое кино",Наше новое кино
@@ -199,12 +193,8 @@ https://cache1.cinerama.uz/1041/tracks-v1a1/mono.m3u8
 https://cache1.cinerama.uz/1036/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="avto24" tvg-logo="https://i.imgur.com/GXSXmN2.png" iptv-org-id="Avto24.ru" group-title="Авто" tvg-name="Авто 24",Авто 24
 https://cache1.cinerama.uz/1430/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="CityEdenAutoGid.ru@SD" tvg-logo="https://i.imgur.com/qpe8L27.png" iptv-org-id="CityEdenAutoGid.ru" group-title="Авто" tvg-name="Сити Эдем АвтоГид",Сити Эдем АвтоГид
-https://cityeden.catcast.tv/content/47515/index.m3u8
 #EXTINF:-1 tvg-id="drive" tvg-logo="https://i.imgur.com/FnuwfSC.png" iptv-org-id="Drive.ru" group-title="Авто" tvg-name="Драйв",Драйв
 https://cache1.cinerama.uz/1421/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="europa-plus-tv" tvg-logo="https://i.imgur.com/GLc4qrc.png" iptv-org-id="EuropaPlusTV.ru" group-title="Музыка" tvg-name="Europa Plus TV",Europa Plus TV
-http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
 #EXTINF:-1 tvg-id="tv-brics" tvg-logo="https://i.imgur.com/vLpm8tN.png" iptv-org-id="TVBRICSRussian.ru" group-title="Федеральные" tvg-name="TV BRICS",TV BRICS
 http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 tvg-id="rtr-planeta-eu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/85/RTR_Planeta_Europe.png" iptv-org-id="RTRPlaneta.ru" group-title="Федеральные" tvg-name="РТР-Планета",РТР-Планета
@@ -220,7 +210,7 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="MatchUltra.ru" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" iptv-org-id="MatchUltra.ru" group-title="Спорт" tvg-name="Match! Ultra",Match! Ultra
 http://31.148.5.241/kanal_3/index.m3u8
 #EXTINF:-1 tvg-id="viasat-sport" tvg-logo="https://i.imgur.com/fXESG0l.png" iptv-org-id="vijuPlusSport.ru" group-title="Спорт" tvg-name="viju+ Sport",viju+ Sport
-http://46.53.200.153:7777/play/a01l/index.m3u8
+https://cache1.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="voleybol" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" iptv-org-id="Volleyball.ru" group-title="Спорт" tvg-name="Волейбол",Волейбол
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 #EXTINF:-1 tvg-id="m1global" tvg-logo="https://i.imgur.com/QhdxNsB.png" iptv-org-id="MMATVcom.ru" group-title="Спорт" tvg-name="MMA-TV.com",MMA-TV.com
@@ -229,10 +219,30 @@ https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 http://178.134.1.158:8081/vkus/index.m3u8
 #EXTINF:-1 tvg-id="russian-18plus" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Russian (18+)",Russian (18+)
 http://cdn.adultiptv.net/russian.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Hardcore (18+)",Hardcore (18+)
+http://cdn.adultiptv.net/hardcore.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Gangbang (18+)",Gangbang (18+)
+http://cdn.adultiptv.net/gangbang.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Threesome (18+)",Threesome (18+)
+http://cdn.adultiptv.net/threesome.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Anal (18+)",Anal (18+)
+http://cdn.adultiptv.net/anal.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Rough (18+)",Rough (18+)
+http://cdn.adultiptv.net/rough.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Interracial (18+)",Interracial (18+)
+http://cdn.adultiptv.net/interracial.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Big Tits (18+)",Big Tits (18+)
+http://cdn.adultiptv.net/bigtits.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Blowjob (18+)",Blowjob (18+)
+http://cdn.adultiptv.net/blowjob.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="Compilation (18+)",Compilation (18+)
+http://cdn.adultiptv.net/compilation.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="XXX" tvg-name="MILF (18+)",MILF (18+)
+http://cdn.adultiptv.net/milf.m3u8
 #EXTINF:-1 tvg-id="dikaya-rybalka-hd" tvg-logo="https://i.imgur.com/e3BFVgt.png" iptv-org-id="Dikayarybalka.ru" group-title="Охота и рыбалка" tvg-name="Дикая рыбалка",Дикая рыбалка
 http://188.113.190.15/69/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-id="oxotnik-i-rybolov" tvg-logo="https://i.imgur.com/Bj1jI7F.png" iptv-org-id="Ohotnikirybolov.ru" group-title="Охота и рыбалка" tvg-name="Охотник и рыболов",Охотник и рыболов
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=qhDm89zzttNoCagtxNzvBw&e=2095622383&scheme=https
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Bd_GmFsORLKpIkA1r1PcpA&e=2095755219&scheme=https
 #EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-logo="https://i.imgur.com/nZwBaeW.png" iptv-org-id="Okhotairybalka.ru" group-title="Охота и рыбалка" tvg-name="Охота и рыбалка",Охота и рыбалка
 https://cache1.cinerama.uz/1038/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="rybalka-i-oxota" tvg-logo="https://www.cableman.ru/sites/default/files/rybalka_i_ohota_int.png" iptv-org-id="Rybalkaiokhota.ru" group-title="Охота и рыбалка" tvg-name="Рыбалка и охота",Рыбалка и охота
@@ -242,7 +252,7 @@ https://cache1.cinerama.uz/1230/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="solnce" tvg-logo="https://iptvx.one/picons/solnce.png" iptv-org-id="Solnce.ru" group-title="Развлекательные" tvg-name="Солнце",Солнце
 http://217.114.191.150/Solnce/index.m3u8
 #EXTINF:-1 tvg-id="spas" tvg-logo="https://i.imgur.com/yY39nMg.png" iptv-org-id="Spas.ru" group-title="Федеральные" tvg-name="Спас",Спас
-https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=VFO3TsHRZ6v192m-f0zn1A&e=2095622386&scheme=https
+https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=QLP-mcgpc2d-3-_CgGTdeQ&e=2095755222&scheme=https
 #EXTINF:-1 tvg-id="pobeda" tvg-logo="https://i.imgur.com/4KiYSln.png" iptv-org-id="Pobeda.ru" group-title="Кино" tvg-name="Победа",Победа
 https://streaming.thestream.cyou/live/43.m3u8
 #EXTINF:-1 tvg-id="retro-tv" tvg-logo="https://iptvx.one/picons/retro-tv.png" iptv-org-id="" group-title="Кино" tvg-name="Ретро",Ретро
@@ -262,7 +272,7 @@ https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 #EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://i.imgur.com/RoYd5pz.png" iptv-org-id="ZagorodnayaZhizn.ru" group-title="Домоводство" tvg-name="Загородная жизнь",Загородная жизнь
 https://cache1.cinerama.uz/1044/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="zagorodny" tvg-logo="https://i.imgur.com/YGqO3Us.png" iptv-org-id="Zagorodnyy.ru" group-title="Домоводство" tvg-name="Загородный",Загородный
-https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=vLar_opQme_y5ZLS_5zDfg&e=2095622389&scheme=https
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=Iut8mNPpDfn_ZtwkN7mNnQ&e=2095755225&scheme=https
 #EXTINF:-1 tvg-id="domashnie-zhivotnye" tvg-logo="https://i.imgur.com/ISJzQGP.png" iptv-org-id="DomashnieZhivotnye.ru" group-title="Домоводство" tvg-name="Домашние животные",Домашние животные
 https://cache1.cinerama.uz/1426/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://i.imgur.com/rX6K6qT.png" iptv-org-id="NTVStyle.ru" group-title="Домоводство" tvg-name="НТВ Стиль",НТВ Стиль
@@ -288,7 +298,7 @@ https://cache1.cinerama.uz/1270/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="malysh" tvg-logo="https://i.imgur.com/c0zZUR1.png" iptv-org-id="SuperGeroi.ru" group-title="Мультики" tvg-name="СуперГерои",СуперГерои
 http://109.94.1.3:8080/132/index.m3u8
 #EXTINF:-1 tvg-id="doktor" tvg-logo="https://i.imgur.com/VNirxxn.png" iptv-org-id="Doctor.ru" group-title="Документальные" tvg-name="Доктор",Доктор
-http://178.134.1.158:8081/doktor/index.m3u8
+https://cache1.cinerama.uz/1409/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="match-nash-sport" tvg-logo="https://i.imgur.com/X02s2UE.png" iptv-org-id="MatchStrana.ru" group-title="Спорт" tvg-name="Матч! Страна",Матч! Страна
 http://188.113.190.15/95/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-id="kxl" tvg-logo="https://i.imgur.com/RgdHdOV.png" iptv-org-id="KHL.ru" group-title="Спорт" tvg-name="КХЛ",КХЛ
@@ -312,7 +322,7 @@ https://cdn.ntv.ru/vitrina/index.m3u8
 #EXTINF:-1 tvg-id="5kanal-ru" tvg-logo="https://i.imgur.com/PQhMXOZ.png" iptv-org-id="Channel5.ru" group-title="Федеральные" tvg-name="Пятый канал",Пятый канал
 http://31.148.5.241/kanal_5/index.m3u8
 #EXTINF:-1 tvg-id="bolshaya-azia" tvg-logo="https://i.imgur.com/vruuPKF.png" iptv-org-id="BigAsia.ru" group-title="Документальные" tvg-name="Большая Азия",Большая Азия
-https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=GYZPV1Xej_jxtq7YGXfI-A&e=2095622398&scheme=https
+https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=Cr2dMrept7GclWQFRal2ZA&e=2095755232&scheme=https
 #EXTINF:-1 tvg-id="evrasia" tvg-logo="https://i.imgur.com/4JUHIVS.png" iptv-org-id="Eurasia.ru" group-title="Федеральные" tvg-name="Евразия",Евразия
 https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
 #EXTINF:-1 tvg-id="FashionTV.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" iptv-org-id="FashionTV.ru" group-title="Развлекательные" tvg-name="FashionTV Россия",FashionTV Россия
@@ -324,9 +334,7 @@ https://streaming.thestream.cyou/live/213.m3u8
 #EXTINF:-1 tvg-id="krasnaya-linia" tvg-logo="https://i.imgur.com/TgZ8Uv1.png" iptv-org-id="RedLine.ru" group-title="Новости" tvg-name="Красная линия",Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 tvg-id="TV21.ru" tvg-logo="https://i.imgur.com/nSmSnH6.png" iptv-org-id="TV21.ru" group-title="Кино" tvg-name="ТВ 21",ТВ 21
-http://178.134.1.158:8081/TVXXI/index.m3u8
-#EXTINF:-1 tvg-id="HorosheeKino.ru" tvg-logo="https://i.imgur.com/ZbOqfy4.png" iptv-org-id="HorosheeKino.ru" group-title="Кино" tvg-name="Хорошее кино",Хорошее кино
-https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
+http://s7.merlive.am/21TV/index.m3u8
 #EXTINF:-1 tvg-id="kino1-tviksel" tvg-logo="https://i.imgur.com/zsCPLs4.png" iptv-org-id="Kino1.ru" group-title="Кино" tvg-name="Кино 1",Кино 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="muzsoyuz" tvg-logo="https://i.imgur.com/Puk1Bhx.png" iptv-org-id="MuzSoyuz.ru" group-title="Музыка" tvg-name="Муз Союз",Муз Союз
@@ -355,3 +363,9 @@ https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="" group-title="Спорт" tvg-name="Мото Драйв",Мото Драйв
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="FIFAPlus.uk" group-title="Спорт" tvg-name="FIFA+",FIFA+
+https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="FITE247.us" group-title="Спорт" tvg-name="FITE 24/7",FITE 24/7
+https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" iptv-org-id="XFCTV.us" group-title="Спорт" tvg-name="XFC TV",XFC TV
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2351
