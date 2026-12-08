@@ -38,9 +38,9 @@ https://cache1.cinerama.uz/1429/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tv3-ru" tvg-logo="https://i.imgur.com/JLAvq8O.png" iptv-org-id="TV3.ru" group-title="Развлекательные" tvg-name="ТВ3",ТВ3
 http://31.148.5.241/kanal_15/index.m3u8
 #EXTINF:-1 tvg-id="tnt" tvg-logo="https://i.imgur.com/T4A6rEI.png" iptv-org-id="TNT.ru" group-title="Развлекательные" tvg-name="ТНТ",ТНТ
-http://31.148.5.241/kanal_19/index.m3u8
+https://streaming.televizor-24-tochka.ru/live/38.m3u8
 #EXTINF:-1 tvg-id="sts" tvg-logo="https://i.imgur.com/ilUzAeb.png" iptv-org-id="STS.ru" group-title="Развлекательные" tvg-name="СТС",СТС
-http://31.148.5.241/kanal_13/index.m3u8
+http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 tvg-id="super" tvg-logo="https://i.imgur.com/nsk8PpB.png" iptv-org-id="Subbota.ru" group-title="Развлекательные" tvg-name="Суббота!",Суббота!
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
 #EXTINF:-1 tvg-id="tvoyo-tv-hd" tvg-logo="https://i.imgur.com/kKAM7dP.png" iptv-org-id="TvoeTV.ru" group-title="Развлекательные" tvg-name="Твое TV HD",Твое TV HD
@@ -58,7 +58,7 @@ https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="rossia1" tvg-logo="https://i.imgur.com/Osd2JHL.png" iptv-org-id="Russia1.ru" group-title="Федеральные" tvg-name="Россия 1 HD",Россия 1 HD
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" iptv-org-id="TVCentr.ru" group-title="Федеральные" tvg-name="ТВ Центр",ТВ Центр
-http://31.148.5.241/kanal_10/index.m3u8
+https://cache1.cinerama.uz/1025/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="kultura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" iptv-org-id="RussiaK.ru" group-title="Федеральные" tvg-name="Культура HD",Культура HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://i.imgur.com/9r1BKzK.png" iptv-org-id="NTV.ru" group-title="Федеральные" tvg-name="НТВ HD",НТВ HD
@@ -208,7 +208,7 @@ http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 tvg-id="match-premier" tvg-logo="https://i.imgur.com/GQPyHYK.png" iptv-org-id="MatchPremier.ru" group-title="Спорт" tvg-name="Match! Premier",Match! Premier
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="MatchUltra.ru" tvg-logo="https://www.kartina.tv/media/news/images/News/SEO/kanal-match-ultra.jpg" iptv-org-id="MatchUltra.ru" group-title="Спорт" tvg-name="Match! Ultra",Match! Ultra
-http://31.148.5.241/kanal_3/index.m3u8
+http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 tvg-id="viasat-sport" tvg-logo="https://i.imgur.com/fXESG0l.png" iptv-org-id="vijuPlusSport.ru" group-title="Спорт" tvg-name="viju+ Sport",viju+ Sport
 https://cache1.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="voleybol" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" iptv-org-id="Volleyball.ru" group-title="Спорт" tvg-name="Волейбол",Волейбол
