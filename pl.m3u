@@ -98,7 +98,7 @@ https://cache1.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="russky-roman" tvg-logo="https://i.imgur.com/cQN0P2B.png" iptv-org-id="Russkiyroman.ru" group-title="Сериалы" tvg-name="Русский Роман",Русский Роман
 http://185.46.16.239:8000/Russkiy_roman
 #EXTINF:-1 tvg-id="bridge-tv" tvg-logo="https://i.imgur.com/qYObfrG.png" iptv-org-id="BRIDGE.ru" group-title="Музыка" tvg-name="BRIDGE",BRIDGE
-http://178.134.1.158:8081/BRIDGE/index.m3u8
+http://194.143.148.28:8080/RT_DOC/index.m3u8
 #EXTINF:-1 tvg-id="bridge-tv-rock" tvg-logo="https://i.imgur.com/MHuwct2.png" iptv-org-id="BRIDGERock.ru" group-title="Музыка" tvg-name="BRIDGE Rock",BRIDGE Rock
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 #EXTINF:-1 tvg-id="DanceHits80.ru@SD" tvg-logo="https://i.imgur.com/uMw3kks.png" iptv-org-id="DanceHits80.ru" group-title="Музыка" tvg-name="DanceHits80",DanceHits80
