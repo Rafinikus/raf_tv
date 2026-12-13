@@ -52,7 +52,7 @@ https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/ind
 #EXTINF:-1 tvg-id="pervy" tvg-logo="https://i.imgur.com/RUSX0rX.png" iptv-org-id="ChannelOne.ru" group-title="Федеральные" tvg-name="Первый канал (ОРТ)",Первый канал (ОРТ)
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=QyBzWvtk6GWx5HZLv7_t1A&e=2095755188&scheme=https
 #EXTINF:-1 tvg-id="mir" tvg-logo="https://i.imgur.com/AqWaJT8.png" iptv-org-id="Mir.ru" group-title="Федеральные" tvg-name="Мир",Мир
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+http://45.153.24.78/MIR/index.m3u8
 #EXTINF:-1 tvg-id="zvezda" tvg-logo="https://i.imgur.com/4PAcpfM.png" iptv-org-id="Zvezda.ru" group-title="Федеральные" tvg-name="Звезда",Звезда
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="rossia1" tvg-logo="https://i.imgur.com/Osd2JHL.png" iptv-org-id="Russia1.ru" group-title="Федеральные" tvg-name="Россия 1 HD",Россия 1 HD
