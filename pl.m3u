@@ -26,7 +26,7 @@ https://cache1.cinerama.uz/1250/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://i.imgur.com/uIiAdBv.png" iptv-org-id="MoyaPlaneta.ru" group-title="Документальные" tvg-name="Моя Планета",Моя Планета
 http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 tvg-id="nauka" tvg-logo="https://i.imgur.com/ZZxzueO.png" iptv-org-id="Nauka.ru" group-title="Документальные" tvg-name="Наука",Наука
-http://185.46.16.239:8000/Nauka_2.0
+https://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-id="2na2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" iptv-org-id="2x2.ru" group-title="Развлекательные" tvg-name="2x2",2x2
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
 #EXTINF:-1 tvg-id="8kanal-ru" tvg-logo="https://i.imgur.com/nUSx1jF.png" iptv-org-id="Channel8.ru" group-title="Развлекательные" tvg-name="8 канал",8 канал
@@ -86,7 +86,7 @@ https://cache1.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="evrokino" tvg-logo="https://i.imgur.com/8LPtPf6.png" iptv-org-id="Evrokino.ru" group-title="Кино" tvg-name="Еврокино",Еврокино
 http://217.113.25.19:6333/play/a03o/index.m3u8
 #EXTINF:-1 tvg-id="illuzion-plus" tvg-logo="https://i.imgur.com/9GvuHQ5.png" iptv-org-id="IllusionPlus.ru" group-title="Кино" tvg-name="Иллюзион+",Иллюзион+
-http://185.46.16.239:8000/Illyuzion+
+http://188.113.190.15/45/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-id="kino-tv-pl" tvg-logo="https://i.imgur.com/sMpamNO.png" iptv-org-id="KinoTV.ru" group-title="Кино" tvg-name="Кино ТВ",Кино ТВ
 http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-id="kinopokaz" tvg-logo="https://i.imgur.com/nNjMyAq.png" iptv-org-id="Kinopokaz.ru" group-title="Кино" tvg-name="Кинопоказ",Кинопоказ
@@ -96,7 +96,7 @@ http://85.117.61.84/mirseriala/index.m3u8
 #EXTINF:-1 tvg-id="rodnoe-kino" tvg-logo="https://i.imgur.com/H70LxoZ.png" iptv-org-id="RodnoeKino.ru" group-title="Кино" tvg-name="Родное Кино",Родное Кино
 https://cache1.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="russky-roman" tvg-logo="https://i.imgur.com/cQN0P2B.png" iptv-org-id="Russkiyroman.ru" group-title="Сериалы" tvg-name="Русский Роман",Русский Роман
-http://185.46.16.239:8000/Russkiy_roman
+https://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 tvg-id="bridge-tv" tvg-logo="https://i.imgur.com/qYObfrG.png" iptv-org-id="BRIDGE.ru" group-title="Музыка" tvg-name="BRIDGE",BRIDGE
 http://194.143.148.28:8080/RT_DOC/index.m3u8
 #EXTINF:-1 tvg-id="bridge-tv-rock" tvg-logo="https://i.imgur.com/MHuwct2.png" iptv-org-id="BRIDGERock.ru" group-title="Музыка" tvg-name="BRIDGE Rock",BRIDGE Rock
